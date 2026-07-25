@@ -1,0 +1,54 @@
+%PDF-1.4
+1 0 obj<< /Type /Catalog /Pages 2 0 R >>endobj
+2 0 obj<< /Type /Pages /Kids [3 0 R] /Count 1 >>endobj
+3 0 obj<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>endobj
+4 0 obj<< /Length 1242 >>stream
+BT
+/F1 10 Tf
+50 750 Td
+(ELECTRONIC PRESCRIPTION - DISPENSA SAMPLE PDF) Tj
+0 -16 Td (Rx Number: RX-2026-99002) Tj
+0 -16 Td (Priority: ROUTINE) Tj
+0 -16 Td (Written: 2026-07-26) Tj
+0 -16 Td (Patient Name: Jordan Lee) Tj
+0 -16 Td (DOB: 1975-09-03) Tj
+0 -16 Td (Sex: M) Tj
+0 -16 Td (MRN: MRN-PDF-99002) Tj
+0 -16 Td (Allergies: Penicillin rash) Tj
+0 -16 Td (Conditions: Type 2 diabetes, Hypertension, Osteoarthritis) Tj
+0 -16 Td (Current Meds: Metformin 500 mg BID, Lisinopril 10 mg daily) Tj
+0 -16 Td (Prescriber: Dr. Carla Mendes, MD) Tj
+0 -16 Td (NPI: 1777888999) Tj
+0 -16 Td (Specialty: Endocrinology) Tj
+0 -16 Td (Clinic: Diabetes and Endocrine Center) Tj
+0 -16 Td (Phone: 555-055-3000) Tj
+0 -16 Td (Medication: Metformin) Tj
+0 -16 Td (Strength: 1000 mg) Tj
+0 -16 Td (Sig: Take 1 tablet by mouth twice daily with meals.) Tj
+0 -16 Td (Quantity: 60) Tj
+0 -16 Td (Days Supply: 30) Tj
+0 -16 Td (Refills: 5) Tj
+0 -16 Td (Medication: Ibuprofen) Tj
+0 -16 Td (Strength: 600 mg) Tj
+0 -16 Td (Sig: Take 1 tablet TID PRN with food.) Tj
+0 -16 Td (Quantity: 30) Tj
+0 -16 Td (Days Supply: 10) Tj
+0 -16 Td (Refills: 0) Tj
+0 -16 Td (Notes: Metformin dose increase. Short NSAID course for OA.) Tj
+0 -16 Td (Signature: Valid electronic signature on file) Tj
+ET
+endstream
+endobj
+5 0 obj<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000056 00000 n 
+0000000111 00000 n 
+0000000235 00000 n 
+0000001527 00000 n 
+trailer<< /Size 6 /Root 1 0 R >>
+startxref
+1595
+%%EOF

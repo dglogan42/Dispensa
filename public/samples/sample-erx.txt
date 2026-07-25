@@ -1,0 +1,51 @@
+ELECTRONIC PRESCRIPTION — DISPENSE CLINIC HANDOFF
+================================================
+
+Rx Number: RX-2026-99001
+Priority: URGENT
+Written: 2026-07-26
+Source: PDF eRx import sample
+
+Patient Name: Sofia Patel
+DOB: 1968-04-12
+Sex: F
+MRN: MRN-PDF-99001
+Allergies: NKDA
+Conditions: Hypertension, Hyperlipidemia, Atrial fibrillation
+Current Meds: Lisinopril 10 mg daily, Aspirin 81 mg daily
+
+Prescriber: Dr. Marcus Webb, MD
+NPI: 1234509876
+DEA: BW1234509
+Specialty: Cardiology
+Clinic: Riverside Heart Partners
+Phone: (555) 014-8800
+
+------------------------------------------------
+MEDICATIONS
+------------------------------------------------
+
+Medication: Warfarin
+Strength: 5 mg
+Sig: Take 1 tablet by mouth daily in the evening. INR monitoring required.
+Quantity: 30
+Days Supply: 30
+Refills: 2
+
+Medication: Amiodarone
+Strength: 200 mg
+Sig: Take 1 tablet by mouth twice daily for 7 days, then once daily.
+Quantity: 37
+Days Supply: 30
+Refills: 1
+
+Medication: Simvastatin
+Strength: 40 mg
+Sig: Take 1 tablet by mouth at bedtime.
+Quantity: 30
+Days Supply: 30
+Refills: 5
+
+Notes: New AF rate/rhythm plan. Patient already on low-dose aspirin. Please counsel on bleeding risk and drug interactions.
+
+Signature: Valid electronic signature on file
